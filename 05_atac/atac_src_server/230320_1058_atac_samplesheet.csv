@@ -1,0 +1,10 @@
+sample,fastq_1,fastq_2,replicate
+culture01,data/AS-952523-LR-67213_R1.fastq.gz,data/AS-952523-LR-67213_R2.fastq.gz,1
+culture01,data/AS-952525-LR-67213_R1.fastq.gz,data/AS-952525-LR-67213_R2.fastq.gz,2
+culture01,data/AS-952527-LR-67213_R1.fastq.gz,data/AS-952527-LR-67213_R2.fastq.gz,3
+culture02,data/AS-952529-LR-67213_R1.fastq.gz,data/AS-952529-LR-67213_R2.fastq.gz,1
+culture02,data/AS-952531-LR-67213_R1.fastq.gz,data/AS-952531-LR-67213_R2.fastq.gz,2
+culture02,data/AS-952533-LR-67213_R1.fastq.gz,data/AS-952533-LR-67213_R2.fastq.gz,3
+culture03,data/AS-952535-LR-67213_R1.fastq.gz,data/AS-952535-LR-67213_R2.fastq.gz,1
+culture03,data/AS-952537-LR-67213_R1.fastq.gz,data/AS-952537-LR-67213_R2.fastq.gz,2
+culture03,data/AS-952539-LR-67213_R1.fastq.gz,data/AS-952539-LR-67213_R2.fastq.gz,3

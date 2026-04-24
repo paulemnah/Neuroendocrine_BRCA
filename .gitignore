@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+
+# R
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Python
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints/
+
+# Editors
+.vscode/
+.idea/
+
+# Large data / outputs (host externally on Zenodo/GEO/EGA)
+*.bam
+*.bai
+*.fastq
+*.fastq.gz
+*.vcf
+*.vcf.gz
+*.bed
+*.bw
+*.bigwig
+*.rds
+*.Rdata
+*.RData
+*.zip
+*.tar.gz
+
+# Generated figures
+*.pdf
+*.png
+*.svg
+*.tiff
